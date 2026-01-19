@@ -2,6 +2,8 @@
 
 **Production-Grade Interactive Mapping Application for Agricultural Data Visualization**
 
+🌐 **Live Application:** [https://cpcl-webapp.vercel.app/](https://cpcl-webapp.vercel.app/)
+
 ## 🎯 Project Overview
 
 An end-to-end data engineering and web development solution that transforms corrupted PDF-extracted agricultural data into a production-ready interactive geographic visualization platform, featuring intelligent coordinate recovery, statistical validation, and professional UI/UX design.
